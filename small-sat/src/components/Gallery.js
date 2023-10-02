@@ -17,7 +17,7 @@ function Gallery() {
       useEffect(() => 
       {
 
-        axios.get('http://3.144.27.204:9000/memes/memes')
+        axios.get('https://3.144.27.204:9000/memes/memes')
          .then((res) => {
             setMemes(res.data);
         })
