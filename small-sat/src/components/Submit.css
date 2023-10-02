@@ -1,0 +1,46 @@
+.meme-container {
+    display: flex;
+    /* flex-direction: column; */
+    text-align: center;
+    margin-top: 10%;
+
+}
+.title {
+    color:black;
+    margin-top: 10%;
+    align-self:start ;
+
+}
+
+.example {
+    width: 30%;
+    /* margin-left: 25%; */
+    /* align-self: center; */
+}
+.newForm {
+    background-color: white;
+    border: 2px solid goldenrod;
+    width:100%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    margin-left: 13%;
+    /* align-self: center; */
+}
+.form-check {
+    text-align: start;
+    align-self: center;
+}
+.inputs {
+display: flex;
+flex-direction: column;
+}
+
+.inputRow {
+    margin-left: 15%;
+}
+.err {
+  padding: 20px;
+  background-color: rgba(255, 0, 0, 0.581);
+  color: white;
+  text-align: start;
+}

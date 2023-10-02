@@ -1,0 +1,52 @@
+.nav  {
+  position: fixed;
+  margin-top: 0;
+  height: 100%;
+  z-index: 1; 
+  color: white;
+  top: 0; 
+  left: 0;
+  background-color: black; 
+  border: 2px solid goldenrod;
+  overflow-x: hidden; 
+  /* contents*/
+  display:flex;
+  flex-direction: column;
+  text-align: start;
+  align-items: center;
+    
+}
+
+a:link, a:visited {
+    text-decoration: none;
+    padding: 15px 20px;
+    text-align: center;
+    color: white;
+  
+  
+}
+a:hover, a:active {
+  text-decoration: none;
+  background-color: goldenrod;
+  border: 2px solid white;
+}
+.external {
+
+  width:90px;
+  margin-top: 30%;
+
+}
+
+
+@media all and (max-width: 600px) {  
+    
+  .nav {
+      flex-direction: column;
+      align-items: center;
+  }
+    
+}
+  
+
+
+    

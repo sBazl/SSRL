@@ -1,0 +1,30 @@
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.galTitle {
+    margin-top: 10px;
+    color: white;
+}
+
+.empty {
+    color: white;
+}
+.btn-right {
+    margin-left: 5px;
+}
+
+.gen-form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* width: 80%; */
+    margin-left: 10px;
+}
+.generator:hover {
+    border: 10px solid goldenrod;
+}
+.user {
+    width: 90%;
+}

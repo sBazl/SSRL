@@ -1,0 +1,51 @@
+video {
+    transform: scale(1.5);
+    position:fixed;
+    height: 100%;
+}
+.btn{
+    margin-top: 10px;
+    background-color: goldenrod;
+    border: 2px solid goldenrod;
+
+}
+.btn:hover {
+    background-color: white;
+    border: 2px solid goldenrod;
+    color:black;
+}
+Row {
+    --bs-gutter-x: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding-right: 85px;
+
+}
+.col-sm-8 {
+    padding-right: 85px;
+}
+.col-sm-4 {
+    text-align: center;
+}
+.info {
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: space-evenly ;
+    color:aliceblue;
+    margin-top: 10%;
+
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+.logo {
+    width: 300px;
+    /* position: absolute; */
+}
+.content {
+    display: flex;
+    align-content: center;  
+}
+.btn-right {
+    margin-left: 5px;
+}
