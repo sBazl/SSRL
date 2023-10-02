@@ -15,7 +15,7 @@ import {Link} from 'react-router-dom'
                     <Link to ="https://gail.uga.edu/commit?search=90072000&desonly=1" className="nav-item">Donate</Link>
                     <Link to ="/maker" className="nav-item">Create</Link>
 
-                    <a className="external"href="http://www.smallsat.uga.edu/"><img alt="ssrl"src="http://www.smallsat.uga.edu/images/ssrl.svg"></img></a>  
+                    <a className="external"href="http://www.smallsat.uga.edu/"><img alt="ssrl"src="https://letsgo2space.com/wp-content/uploads/2022/03/ssrl-logotype-black1-1.png"></img></a>  
                 </div>                 
                </>
             );

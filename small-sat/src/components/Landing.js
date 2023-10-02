@@ -19,7 +19,7 @@ return(
 
         <div className="info">
             <Row>
-                <Col sm={4}><img className="logo" alt="memesat" src = "http://www.smallsat.uga.edu/images/cubesat/MEMESAT-1.png">
+                <Col sm={4}><img className="logo" alt="memesat" src = "https://letsgo2space.com/wp-content/uploads/2022/03/MEMESAT-1.png">
                     </img>
                     <Button className="btn" onClick={() =>navigate('/new-meme') }> Submit Meme</Button>
                     <Button className="btn-right" onClick={() =>navigate('/maker') }> Make Meme</Button>
