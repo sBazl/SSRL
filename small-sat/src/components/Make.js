@@ -1,4 +1,4 @@
-import { useState ,useEffect} from 'react';
+import { useState} from 'react';
 import axios from "axios";
 import Meme from "./Meme"
 import Form from 'react-bootstrap/Form';
