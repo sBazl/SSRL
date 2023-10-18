@@ -40,7 +40,7 @@ function Submit() {
             author: author
         }
 
-        await axios.post("http://3.144.27.204:9000/memes/new/meme", newMeme)
+        await axios.post("https://plyxiw7uqk.execute-api.us-east-2.amazonaws.com/memes/new/meme", newMeme)
             .then((res) => {        
                 navigate('/all')
                 console.log('NEW MEMEEEEE!!!');        
