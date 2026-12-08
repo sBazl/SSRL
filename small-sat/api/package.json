@@ -8,8 +8,5 @@
     "start": "node server.js"
   },
   "author": "sterl",
-  "license": "ISC",
-  "dependencies": {
-    "vercel": "^32.3.1"
-  }
+  "license": "ISC"
 }
